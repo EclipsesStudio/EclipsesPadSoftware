@@ -1,5 +1,7 @@
 # 🌌 EclipsesPad Software
 
+![Downloads](https://shields.io/github/downloads/EclipsesStudio/EclipsesPadSoftware/total?color=7C3AED&style=for-the-badge)
+
 **EclipsesPad Software** — лёгкий ремаппер с минимальной задержкой для кейпадов **EclipsesPad** (и любых HID-кейпадов/мышей) от **Eclipses Studio**.  
 Работает на базе драйвера **Interception**: переназначает кнопки и колесо кейпада, не затрагивая основную мышь.
 
